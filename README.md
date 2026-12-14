@@ -1,24 +1,70 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="Ayaan, developer. I build web apps, APIs and tools for quant research, mostly in TypeScript and Python."></picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=220&section=header&text=Ayaan&fontColor=ffffff&fontSize=64&desc=I%20build%20web%20apps%2C%20APIs%20and%20quant%20tools&descAlignY=62" alt="Ayaan: I build web apps, APIs and quant tools" />
+<br>
 
-<img src="https://skillicons.dev/icons?i=ts,py,nextjs,react,threejs,nodejs,express,prisma,supabase,vercel" alt="TypeScript, Python, Next.js, React, Three.js, Node.js, Express, Prisma, Supabase, Vercel" />
+### Work
 
-</div>
+<a href="https://tryday-six.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tryday-dark.svg"><img src="assets/p-tryday-light.svg" width="100%" alt="Tryday: try the job before you choose the career"></picture></a>
+<a href="https://quant-workbench.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-quant-dark.svg"><img src="assets/p-quant-light.svg" width="100%" alt="Quant Workbench: backtesting and factor research"></picture></a>
+<a href="https://github.com/BTW-ITZAyaan/production-rest-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-api-dark.svg"><img src="assets/p-api-light.svg" width="100%" alt="REST API with auth, validation, rate limits and docs"></picture></a>
 
-## 🚀 Featured projects
+<sub>Source: <a href="https://github.com/BTW-ITZAyaan/tryday">Tryday</a> · <a href="https://github.com/BTW-ITZAyaan/quant_workbench">Quant Workbench</a> · <a href="https://github.com/BTW-ITZAyaan/production-rest-api">REST API</a></sub>
 
-### [Tryday](https://github.com/BTW-ITZAyaan/tryday) · [Live demo](https://tryday-six.vercel.app)
-**Try the job before you choose the career.** Short, real work tasks in finance, marketing and coding that help you find what fits you.
+<br>
 
-`Next.js` `TypeScript` `Supabase` `Three.js`
+### Stack
 
-### [Quant Research Workbench](https://github.com/BTW-ITZAyaan/quant_workbench) · [Live app](https://quant-workbench.streamlit.app/)
-Research equity factor strategies: backtesting with trading costs, factor analysis, a LightGBM model, portfolio optimizers and walk-forward validation.
+| | |
+|:--|:--|
+| Languages | TypeScript, Python |
+| Frontend | Next.js, React, Three.js |
+| Backend | Node.js, Express, Prisma, SQLite, Supabase |
+| Tools | Git, GitHub, Vercel |
 
-`Python` `Streamlit` `LightGBM`
+<!-- Soft skills: keep only what is true for you, then move the line outside this comment
+| Beyond code | Communication, Leadership, Teamwork, Problem solving, Event management, Critical thinking |
+-->
 
-### [Production REST API](https://github.com/BTW-ITZAyaan/production-rest-api)
-A REST API with JWT auth, input validation, rate limiting and interactive API docs.
+<br>
 
-`TypeScript` `Express` `Prisma` `Zod` `Jest`
+### Activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub stats"></picture>
+
+<br><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="100%" alt="Most used languages"></picture>
+
+<br><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Contributions over the last 30 days"></picture>
+
+<br><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" width="100%" alt="Snake moving across my contribution graph"></picture>
+
+<br>
+
+### Achievements
+
+<details>
+<summary>Show achievements and certifications</summary>
+<br>
+
+- Built [Tryday](https://tryday-six.vercel.app), a career-trial web app
+- Built [Quant Research Workbench](https://quant-workbench.streamlit.app/), a research app for factor strategies
+
+<!-- Add real ones here: - Name, issuer, year -->
+</details>
+
+<br>
+
+### Elsewhere
+
+[GitHub](https://github.com/BTW-ITZAyaan) <!-- add LinkedIn, X or email here -->
+
+<br>
+
+<sub>Keep learning, keep building.</sub>
+
+![Profile views](https://komarev.com/ghpvc/?username=BTW-ITZAyaan&color=6e7681&style=flat&label=views)
