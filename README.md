@@ -1,32 +1,25 @@
-<div align="center">
- 
-<img src="map.svg" width="100%" alt="Ayaan's network map: TypeScript and Python lines connecting Tryday, Quant Workbench and a REST API" />
- 
-<img src="header-skills.svg" width="100%" alt="Skills" />
-<img src="skills.svg" width="100%" alt="Skills by line: languages, frontend, backend and data, tools, and what I'm exploring next" />
- 
-<img src="board.svg" width="100%" alt="Departures: my projects" />
-<a href="https://tryday-six.vercel.app"><img src="row-tryday.svg" width="100%" alt="Tryday: try the job before you choose the career" /></a>
-<a href="https://quant-workbench.streamlit.app/"><img src="row-quant.svg" width="100%" alt="Quant Workbench: backtesting and factor research" /></a>
-<a href="https://github.com/BTW-ITZAyaan/production-rest-api"><img src="row-api.svg" width="100%" alt="REST API with auth, validation, rate limits and docs" /></a>
- 
-<sub>Source code: <a href="https://github.com/BTW-ITZAyaan/tryday">Tryday</a> · <a href="https://github.com/BTW-ITZAyaan/quant_workbench">Quant Workbench</a> · <a href="https://github.com/BTW-ITZAyaan/production-rest-api">REST API</a></sub>
- 
-<img src="header-stats.svg" width="100%" alt="Station stats" />
- 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=BTW-ITZAyaan&show_icons=true&hide_border=true&border_radius=12&bg_color=17181c&title_color=ffc43d&text_color=f4f0e6&icon_color=e0452c&ring_color=ffc43d" />
-<img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BTW-ITZAyaan&layout=compact&hide_border=true&border_radius=12&bg_color=17181c&title_color=ffc43d&text_color=f4f0e6&langs_count=8" />
- 
-<img src="header-activity.svg" width="100%" alt="Contribution line" />
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BTW-ITZAyaan/BTW-ITZAyaan/output/snake.svg" />
-  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/BTW-ITZAyaan/BTW-ITZAyaan/output/snake-light.svg" />
-</picture>
- 
-<img src="https://komarev.com/ghpvc/?username=BTW-ITZAyaan&label=PROFILE+VIEWS&color=e0452c&style=flat-square" alt="Profile views" />
- 
-<img src="footer.svg" width="100%" alt="Next stop: whatever I build next. Mind the gap." />
- 
-</div>
- 
+# Hi, I’m Ayaan Kuhar 👋
+
+BCA student at Christ University, Bangalore (class of 2028), looking for a software development internship.
+
+I build web apps and data tools with TypeScript, Python, React, Next.js and Node.js.
+
+## Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Tryday](https://github.com/BTW-ITZAyaan/tryday) ([live](https://tryday-six.vercel.app)) | Try sample job tasks before choosing a career | Next.js, TypeScript, Supabase |
+| [Quant Research Workbench](https://github.com/BTW-ITZAyaan/quant_workbench) ([live](https://quant-workbench.streamlit.app/)) | Equity factor research and backtesting | Python, Streamlit, LightGBM |
+| [Production REST API](https://github.com/BTW-ITZAyaan/production-rest-api) | Authentication, validation, rate limits and API docs | Express, Prisma, PostgreSQL |
+| [Quantum Board](https://github.com/BTW-ITZAyaan/quantum-board) ([live](https://quantum-board.vercel.app/)) | Peer-to-peer collaborative whiteboard | Yjs, WebRTC, IndexedDB |
+| [Quantum Field Visualizer](https://github.com/BTW-ITZAyaan/quantum-field-viz) ([live](https://quantum-field-viz.vercel.app)) | Interactive particle simulation | JavaScript, Canvas, Vite |
+
+## Skills
+
+**Languages:** TypeScript, JavaScript, Python, C++, SQL  
+**Web:** React, Next.js, Node.js, Express  
+**Data and tools:** PostgreSQL, Supabase, Git, Vercel
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ayaankuhar) · [Email](mailto:ayaankuhar1@gmail.com)
